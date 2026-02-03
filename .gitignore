@@ -1,16 +1,24 @@
+# Visual Studio
 .vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
+# Build output
 Debug/
 Release/
 x64/
 x86/
 
+# Intermediate files
 *.obj
 *.pch
 *.pdb
 *.ilk
 *.tlog
 
+# QT
 moc_*.cpp
 ui_*.h
 qrc_*.cpp
@@ -18,5 +26,5 @@ qrc_*.cpp
 CMakeFiles/
 CMakeCache.txt
 
-*.exe
-*.dll
+
+
